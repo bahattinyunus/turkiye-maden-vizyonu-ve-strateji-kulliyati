@@ -153,3 +153,7 @@ Bu proje [MIT Lisansı](LICENSE) ile korunmaktadır. Akademik çalışmalarını
   <b>Geleceği tahmin etmenin en iyi yolu, onu veriye dayalı stratejilerle inşa etmektir.</b><br>
   <i>Türkiye'nin yer altı zenginliklerini, dünyanın en ileri aklıyla buluşturuyoruz.</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
